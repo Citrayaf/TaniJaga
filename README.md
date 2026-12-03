@@ -24,7 +24,7 @@ This project is our entry to the **Forward AI in Business Hackathon** (Universit
 | **Team** | Team TaniJaga: Muhammad Rayes Fitra Gifari, Citra Yasin Akbar Fadhlika, Muhammad Faiq Aurelio, Ayu Asfihani, Dawin Gunawan |
 | **Live demo** | https://tanijogo.onrender.com/ |
 | **Demo video (3–5 min)** | https://youtu.be/1NO2LqWhtUk |
-| **Pitch deck** |  |
+| **Pitch deck** | https://github.com/Citrayaf/TaniJaga/blob/main/deck/TaniJaga_Pitch_Deck_MBG.pdf |
 
 This repository is a fork of [Muhammad Rayes Fitra Gifari's repository](https://github.com/oejanggg/tanijogo), which holds the original commit history.
 
